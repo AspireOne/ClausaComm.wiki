@@ -1,0 +1,8 @@
+- databáze (na profily), login, uložený seznam přátel (optional - furt možnost LAN)
+- opravení a polishnutí instalátoru
+- hlasové volání
+- online verze?
+- lepší zadávání IP
+- Group chaty
+- Nějaké srandy jako emotes, synchronizované věci/data na obrazovce, status
+- synchronizace s webem 
